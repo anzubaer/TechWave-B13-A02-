@@ -79,6 +79,30 @@ body {
 /* Meet the Host section */
 
 /* footer section */
+.footer{
+    display: flex;
+    position: relative;
+}
+
+.text-footer{
+    position: absolute;
+}
+
+/* Content */
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 25px;
+}
+
+.socials span {
+  color: #cfcfcf;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+}
+
 
 
 /* Responsive Breakpoints for Small device: up to 576 px */
