@@ -1,0 +1,90 @@
+/* share style */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0c0220;
+}
+
+/* nav section */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 60px;
+  background: linear-gradient(90deg, #12002b, #2a004f);
+}
+
+.text-logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+}
+.text-logo span {
+  color: #ff2fb3;
+}
+/* Menu */
+.menu a {
+  margin: 0 18px;
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+.menu a:hover {
+  color: #ffffff;
+}
+
+/* Subscribe Button */
+.subscribe-btn {
+  padding: 10px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(90deg, #ff9a00, #ff2fb3);
+  transition: transform 0.3s ease;
+}
+
+.subscribe-btn:hover {
+  transform: scale(1.15);
+}
+
+/* Banner Section */
+.Banner {
+  position: relative;
+}
+.hero-bg{
+    
+}
+.hero-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 250px; 
+}
+
+
+/* About the Podcast section */
+
+/* Why Choose TechWave */
+
+/* Featured Episodes section */
+
+/* Meet the Host section */
+
+/* footer section */
+
+
+/* Responsive Breakpoints for Small device: up to 576 px */
+
+
+/* Responsive Breakpoints for Medium Device: 576px to 992 px (Optional) */
+
+
+/* Responsive Breakpoints for Large Device: above 992 px */
